@@ -1,0 +1,38 @@
+{
+  "name": "ads-performance-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:single": "vite build --mode single",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@syncfusion/ej2-base": "35.1.37",
+    "@syncfusion/ej2-react-base": "35.1.37",
+    "@syncfusion/ej2-react-buttons": "35.1.41",
+    "@syncfusion/ej2-react-calendars": "35.1.43",
+    "@syncfusion/ej2-react-charts": "35.1.46",
+    "@syncfusion/ej2-react-dropdowns": "35.1.46",
+    "@syncfusion/ej2-react-grids": "35.1.42",
+    "@syncfusion/ej2-react-lists": "35.1.43",
+    "@syncfusion/ej2-react-navigations": "35.1.46",
+    "@syncfusion/ej2-react-notifications": "35.1.37",
+    "@syncfusion/ej2-react-progressbar": "35.1.37",
+    "@syncfusion/ej2-react-splitbuttons": "35.1.37",
+    "@syncfusion/ej2-tailwind3-theme": "35.1.46",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vite-plugin-singlefile": "2.3.4"
+  }
+}
