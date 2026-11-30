@@ -90,3 +90,12 @@ The page follows the operating system setting. It also follows `data-theme="ligh
 - **Object props count as changes.** Syncfusion treats a new object (for example `padding={{...}}`) as a property change and redraws. `Spark.tsx` keeps every object prop module-level or memoized.
 - **Grid `rowHeight` collapses multi-line cells.** Setting `rowHeight` makes the Grid apply `line-height: 0` to cells, including buttons inside them, which stacks two-line content on top of itself. `styles.css` resets it for the table's cells.
 - **Grid templates and stale values.** The table's footer templates read totals through a ref, so they stay current after the channel filter changes.
+
+## Hosting on Azure Linux App Service
+
+The app is served from the base path `/ej2-syncfusion-ads-dashboard/`.
+
+- `vite.config.ts` sets `base` so built assets load from that path.
+- `server.js` serves `dist/` under the base path. It redirects `/ej2-syncfusion-ads-dashboard` to the path with a trailing slash. Unknown routes fall back to `index.html`. `/healthz` returns `ok`.
+- Build with `npm run build`, then start with `npm start` (set this as the App Service startup command). The server reads the `PORT` setting that App Service provides.
+- In the Google Load Balancer, route the path `/ej2-syncfusion-ads-dashboard/*` to the App Service backend without rewriting the path. Use `/healthz` for the health check.
